@@ -1,0 +1,58 @@
+{
+    "key": "group_page_industries_list",
+    "title": "Trang Lĩnh vực hoạt động",
+    "fields": [
+        {
+            "key": "field_industries_list_tab_1",
+            "label": "Lĩnh vực hoạt động",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_industries_list_show_1",
+            "label": "Hiển thị danh sách Lĩnh vực",
+            "name": "show_industries_1",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_industries_list_title",
+            "label": "Tiêu đề Section",
+            "name": "industries_1_title",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_industries_list_desc",
+            "label": "Mô tả",
+            "name": "industries_1_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/template-industries-list.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

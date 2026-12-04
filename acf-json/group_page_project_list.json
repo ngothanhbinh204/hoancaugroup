@@ -1,0 +1,152 @@
+{
+    "key": "group_page_project_list",
+    "title": "Trang Danh sách Dự án",
+    "fields": [
+        {
+            "key": "field_project_list_tab_1",
+            "label": "Project 1: Bộ sưu tập",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_list_show_1",
+            "label": "Hiển thị Bộ sưu tập dự án",
+            "name": "show_project_1",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_list_1_title",
+            "label": "Tiêu đề Bộ sưu tập",
+            "name": "project_1_title",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_project_list_1_items",
+            "label": "Chọn dự án trong Bộ sưu tập",
+            "name": "project_1_items",
+            "type": "relationship",
+            "post_type": [
+                "project"
+            ],
+            "taxonomy": "",
+            "filters": [
+                "search",
+                "taxonomy"
+            ],
+            "return_format": "id"
+        },
+        {
+            "key": "field_project_list_tab_2",
+            "label": "Project 2: Khám phá dự án",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_list_show_2",
+            "label": "Hiển thị Khám phá dự án",
+            "name": "show_project_2",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_list_2_title",
+            "label": "Tiêu đề Khám phá dự án",
+            "name": "project_2_title",
+            "type": "text"
+        },
+        {
+            "key": "field_project_list_2_cats",
+            "label": "Danh mục Dự án hiển thị",
+            "name": "project_2_cats",
+            "type": "taxonomy",
+            "taxonomy": "project_cat",
+            "field_type": "checkbox",
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "object",
+            "multiple": 0,
+            "allow_null": 0
+        },
+        {
+            "key": "field_project_list_tab_3",
+            "label": "Project 3: Tin tức nổi bật",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_list_show_3",
+            "label": "Hiển thị Tin tức nổi bật",
+            "name": "show_project_3",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_list_3_title",
+            "label": "Tiêu đề Tin tức nổi bật",
+            "name": "project_3_title",
+            "type": "text"
+        },
+        {
+            "key": "field_project_list_3_posts",
+            "label": "Chọn bài viết nổi bật",
+            "name": "project_3_posts",
+            "type": "relationship",
+            "post_type": [
+                "post"
+            ],
+            "taxonomy": "",
+            "filters": [
+                "search",
+                "taxonomy"
+            ],
+            "return_format": "id"
+        },
+        {
+            "key": "field_project_list_tab_partner",
+            "label": "Đối tác (Shared)",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_list_show_partner",
+            "label": "Hiển thị mục Đối tác (Theme Options)",
+            "name": "show_project_list_partner",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/template-project-list.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

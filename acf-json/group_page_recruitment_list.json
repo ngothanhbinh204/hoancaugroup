@@ -1,0 +1,228 @@
+{
+    "key": "group_page_recruitment_list",
+    "title": "Trang Tuyển dụng",
+    "fields": [
+        {
+            "key": "field_recruitment_list_tab_1",
+            "label": "Recruitment 1: Giới thiệu",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_recruitment_list_show_1",
+            "label": "Hiển thị mục Giới thiệu",
+            "name": "show_recruitment_1",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_recruitment_list_1_title",
+            "label": "Tiêu đề",
+            "name": "recruitment_1_title",
+            "type": "text"
+        },
+        {
+            "key": "field_recruitment_list_1_content",
+            "label": "Nội dung",
+            "name": "recruitment_1_content",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_recruitment_list_tab_2",
+            "label": "Recruitment 2: Tại sao chọn",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_recruitment_list_show_2",
+            "label": "Hiển thị mục Tại sao chọn",
+            "name": "show_recruitment_2",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_recruitment_list_2_subtitle",
+            "label": "Phụ đề nhỏ",
+            "name": "recruitment_2_subtitle",
+            "type": "text"
+        },
+        {
+            "key": "field_recruitment_list_2_title",
+            "label": "Tiêu đề",
+            "name": "recruitment_2_title",
+            "type": "text"
+        },
+        {
+            "key": "field_recruitment_list_2_content",
+            "label": "Nội dung",
+            "name": "recruitment_2_content",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_recruitment_list_2_items",
+            "label": "Danh sách lý do",
+            "name": "recruitment_2_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm lý do",
+            "sub_fields": [
+                {
+                    "key": "field_recruitment_list_2_items_item_image",
+                    "label": "Hình ảnh",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_recruitment_list_2_items_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_recruitment_list_2_items_item_content",
+                    "label": "Mô tả",
+                    "name": "item_content",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_recruitment_list_2_items_item_link",
+                    "label": "Liên kết (tùy chọn)",
+                    "name": "item_link",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        },
+        {
+            "key": "field_recruitment_list_tab_3",
+            "label": "Recruitment 3: Phúc lợi",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_recruitment_list_show_3",
+            "label": "Hiển thị mục Phúc lợi",
+            "name": "show_recruitment_3",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_recruitment_list_3_decor",
+            "label": "Ảnh trang trí (Decor)",
+            "name": "recruitment_3_decor",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_recruitment_list_3_title",
+            "label": "Tiêu đề",
+            "name": "recruitment_3_title",
+            "type": "text"
+        },
+        {
+            "key": "field_recruitment_list_3_items",
+            "label": "Danh sách chính sách",
+            "name": "recruitment_3_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm chính sách",
+            "sub_fields": [
+                {
+                    "key": "field_recruitment_list_3_items_item_icon",
+                    "label": "Icon (SVG/Ảnh)",
+                    "name": "item_icon",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all"
+                },
+                {
+                    "key": "field_recruitment_list_3_items_item_icon_name",
+                    "label": "Material Icon (nếu không up ảnh)",
+                    "name": "item_icon_name",
+                    "type": "text"
+                },
+                {
+                    "key": "field_recruitment_list_3_items_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_recruitment_list_3_items_item_content",
+                    "label": "Mô tả",
+                    "name": "item_content",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                }
+            ]
+        },
+        {
+            "key": "field_recruitment_list_tab_job",
+            "label": "Cơ hội nghề nghiệp",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_recruitment_list_show_job",
+            "label": "Hiển thị Danh sách việc làm",
+            "name": "show_recruitment_job",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_recruitment_list_job_title",
+            "label": "Tiêu đề Cơ hội nghề nghiệp",
+            "name": "recruitment_job_title",
+            "type": "text"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/template-recruitment-list.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

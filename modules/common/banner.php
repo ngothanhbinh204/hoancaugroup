@@ -108,14 +108,32 @@ if ($banner_type === 'home_slide') :
 	</section>
 <?php
 else :
-	$img_pc = function_exists('get_field') ? get_field('banner_image_pc', $first_banner_id) : '';
-	$img_mb = function_exists('get_field') ? get_field('banner_image_mobile', $first_banner_id) : '';
-	$title  = function_exists('get_field') ? get_field('banner_title', $first_banner_id) : '';
-	if (empty($img_pc) && empty($img_mb) && empty($title)) {
+	$img_pc         = function_exists('get_field') ? get_field('banner_image_pc', $first_banner_id) : '';
+	$img_mb         = function_exists('get_field') ? get_field('banner_image_mobile', $first_banner_id) : '';
+	$title          = function_exists('get_field') ? get_field('banner_title', $first_banner_id) : '';
+	$about_year          = function_exists('get_field') ? (string) get_field('banner_about_year', $first_banner_id) : '';
+	$about_subtitle      = function_exists('get_field') ? (string) get_field('banner_about_subtitle', $first_banner_id) : '';
+	$project_intro_title = function_exists('get_field') ? get_field('banner_project_intro_title', $first_banner_id) : '';
+	$project_main_title  = function_exists('get_field') ? (string) get_field('banner_project_main_title', $first_banner_id) : '';
+	$project_main_desc   = function_exists('get_field') ? get_field('banner_project_main_desc', $first_banner_id) : '';
+	$project_link        = function_exists('get_field') ? get_field('banner_link', $first_banner_id) : array();
+	if (empty($img_pc) && empty($img_mb) && empty($title) && empty($about_year) && empty($about_subtitle) && empty($project_intro_title) && empty($project_main_title)) {
 		return;
 	}
+	$is_about_banner   = ($banner_type === 'about' || $args['banner_class'] === 'page-banner-about');
+	$is_project_banner = ($banner_type === 'project' || $args['banner_class'] === 'page-banner-project');
 ?>
+	<?php if ($is_about_banner) : ?>
+	<section class="page-banner-about">
+	<?php elseif ($is_project_banner) : ?>
+	<section class="page-banner-project">
+	<?php elseif ($args['banner_class'] === 'page-banner-main') : ?>
+	<section class="page-banner-main">
+	<?php elseif ($args['banner_class'] === 'page-banner-default') : ?>
+	<section class="page-banner-default">
+	<?php else : ?>
 	<section class="<?php echo esc_attr($args['banner_class']); ?>">
+	<?php endif; ?>
 		<div class="img img-ratio ratio:pt-[1080_1920]">
 			<?php
 			if (!empty($img_pc)) {
@@ -132,7 +150,46 @@ else :
 			}
 			?>
 		</div>
-		<?php if (!empty($title)) : ?>
+		<?php if ($is_project_banner) : ?>
+			<div class="content">
+				<div class="wrap hide-scrollbar overflow-auto">
+					<?php if (!empty($project_intro_title)) : ?>
+						<div class="panel panel-intro flex items-center justify-center w-full">
+							<h1 class="title heading-1 font-bold uppercase text-white text-center tracking-[-0.96px]"><?php echo wp_kses_post($project_intro_title); ?></h1>
+						</div>
+					<?php endif; ?>
+					<?php if (!empty($project_main_title) || !empty($project_main_desc) || !empty($project_link['url'])) : ?>
+						<div class="panel panel-main flex flex-col items-center justify-center gap-6 w-full">
+							<?php if (!empty($project_main_title)) : ?>
+								<h2 class="title heading-1 font-bold uppercase text-white text-center tracking-[-0.96px] rem:max-w-[995px]"><?php echo esc_html($project_main_title); ?></h2>
+							<?php endif; ?>
+							<?php if (!empty($project_main_desc)) : ?>
+								<div class="ctn body-2 font-medium text-white text-center rem:max-w-[1073px]"><?php echo wp_kses_post($project_main_desc); ?></div>
+							<?php endif; ?>
+							<?php if (!empty($project_link['url'])) : ?>
+								<a class="btn btn-primary" href="<?php echo esc_url($project_link['url']); ?>"<?php echo !empty($project_link['target']) ? ' target="' . esc_attr($project_link['target']) . '" rel="noopener"' : ''; ?>>
+									<span><?php echo esc_html(!empty($project_link['title']) ? $project_link['title'] : __('Tìm hiểu thêm', 'canhcamtheme')); ?></span>
+									<div class="icon"></div>
+								</a>
+							<?php endif; ?>
+						</div>
+					<?php endif; ?>
+				</div>
+			</div>
+		<?php elseif ($is_about_banner) : ?>
+			<?php if (!empty($about_year) || !empty($about_subtitle)) : ?>
+				<div class="content">
+					<div class="wrap-title">
+						<?php if (!empty($about_year)) : ?>
+							<div class="year" data-text="<?php echo esc_attr($about_year); ?>"><span class="text"><?php echo esc_html($about_year); ?></span></div>
+						<?php endif; ?>
+						<?php if (!empty($about_subtitle)) : ?>
+							<div class="subtitle"><?php echo esc_html($about_subtitle); ?></div>
+						<?php endif; ?>
+					</div>
+				</div>
+			<?php endif; ?>
+		<?php elseif (!empty($title)) : ?>
 			<div class="content">
 				<div class="title block-title !font-bold !text-white rem:max-w-[960px]"><?php echo wp_kses_post($title); ?></div>
 			</div>

@@ -1,0 +1,495 @@
+{
+    "key": "group_page_home",
+    "title": "Page: Trang chủ (Home)",
+    "fields": [
+        {
+            "key": "field_home_tab_home_2",
+            "label": "Section 2: Giới thiệu",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_home_home_2_show",
+            "label": "Hiển thị Section Giới thiệu",
+            "name": "show_home_2",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_home_home_2_stroke",
+            "label": "Chữ nền (Stroke)",
+            "name": "home_2_stroke",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_2_title",
+            "label": "Tiêu đề Section",
+            "name": "home_2_title",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_2_desc",
+            "label": "Mô tả",
+            "name": "home_2_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_home_home_2_link",
+            "label": "Nút / Liên kết",
+            "name": "home_2_link",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_home_home_2_items",
+            "label": "Giá trị cốt lõi",
+            "name": "home_2_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm giá trị",
+            "sub_fields": [
+                {
+                    "key": "field_home_home_2_item_image",
+                    "label": "Hình ảnh",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_home_home_2_item_letter",
+                    "label": "Chữ cái đại diện",
+                    "name": "item_letter",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_2_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_2_item_desc",
+                    "label": "Mô tả",
+                    "name": "item_desc",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                }
+            ]
+        },
+        {
+            "key": "field_home_tab_home_3",
+            "label": "Section 3: Con số nổi bật",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_home_home_3_show",
+            "label": "Hiển thị Section Con số nổi bật",
+            "name": "show_home_3",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_home_home_3_stroke",
+            "label": "Chữ nền (Stroke)",
+            "name": "home_3_stroke",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_3_title",
+            "label": "Tiêu đề Section",
+            "name": "home_3_title",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_3_desc",
+            "label": "Mô tả",
+            "name": "home_3_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_home_home_3_stats",
+            "label": "Danh sách con số",
+            "name": "home_3_stats",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm con số",
+            "sub_fields": [
+                {
+                    "key": "field_home_home_3_stats_item_number",
+                    "label": "Số (data-number)",
+                    "name": "item_number",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_stats_item_suffix",
+                    "label": "Hậu tố (Suffix)",
+                    "name": "item_suffix",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_stats_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_home_home_3_map_bg",
+            "label": "Ảnh nền bản đồ (Desktop)",
+            "name": "home_3_map_bg",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_home_home_3_map_bg_mobile",
+            "label": "Ảnh nền bản đồ (Mobile)",
+            "name": "home_3_map_bg_mobile",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_home_home_3_locations",
+            "label": "Danh sách điểm trên bản đồ",
+            "name": "home_3_locations",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm điểm",
+            "sub_fields": [
+                {
+                    "key": "field_home_home_3_locations_item_name",
+                    "label": "Tên địa điểm",
+                    "name": "item_name",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_locations_item_address",
+                    "label": "Địa chỉ",
+                    "name": "item_address",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_locations_item_pc_left",
+                    "label": "PC Left (%)",
+                    "name": "item_pc_left",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_locations_item_pc_top",
+                    "label": "PC Top (%)",
+                    "name": "item_pc_top",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_locations_item_mb_left",
+                    "label": "Mobile Left (%)",
+                    "name": "item_mb_left",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_locations_item_mb_top",
+                    "label": "Mobile Top (%)",
+                    "name": "item_mb_top",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_home_home_3_map_labels",
+            "label": "Nhãn quần đảo / đảo trên bản đồ",
+            "name": "home_3_map_labels",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm nhãn",
+            "sub_fields": [
+                {
+                    "key": "field_home_home_3_map_labels_item_name",
+                    "label": "Tên nhãn",
+                    "name": "item_name",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_map_labels_item_pc_left",
+                    "label": "PC Left (%)",
+                    "name": "item_pc_left",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_map_labels_item_pc_top",
+                    "label": "PC Top (%)",
+                    "name": "item_pc_top",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_map_labels_item_mb_left",
+                    "label": "Mobile Left (%)",
+                    "name": "item_mb_left",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_home_3_map_labels_item_mb_top",
+                    "label": "Mobile Top (%)",
+                    "name": "item_mb_top",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_home_tab_home_4",
+            "label": "Section 4: Lĩnh vực hoạt động",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_home_home_4_show",
+            "label": "Hiển thị Section Lĩnh vực hoạt động",
+            "name": "show_home_4",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_home_home_4_stroke",
+            "label": "Chữ nền (Stroke)",
+            "name": "home_4_stroke",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_4_title",
+            "label": "Tiêu đề Section",
+            "name": "home_4_title",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_4_items",
+            "label": "Danh sách Lĩnh vực",
+            "name": "home_4_items",
+            "type": "relationship",
+            "post_type": [
+                "industry"
+            ],
+            "taxonomy": "",
+            "filters": [
+                "search",
+                "taxonomy"
+            ],
+            "elements": "",
+            "min": "",
+            "max": "",
+            "return_format": "id"
+        },
+        {
+            "key": "field_home_tab_home_5",
+            "label": "Section 5: Dự án",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_home_home_5_show",
+            "label": "Hiển thị Section Dự án",
+            "name": "show_home_5",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_home_home_5_stroke",
+            "label": "Chữ nền (Stroke)",
+            "name": "home_5_stroke",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_5_title",
+            "label": "Tiêu đề Section",
+            "name": "home_5_title",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_5_cats",
+            "label": "Danh mục Dự án hiển thị",
+            "name": "home_5_cats",
+            "type": "taxonomy",
+            "taxonomy": "project_cat",
+            "field_type": "checkbox",
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "object",
+            "multiple": 0,
+            "allow_null": 0
+        },
+        {
+            "key": "field_home_home_5_all_link",
+            "label": "Nút Xem tất cả dự án",
+            "name": "home_5_all_link",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_home_tab_home_6",
+            "label": "Section 6: Đối tác",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_home_home_6_show",
+            "label": "Hiển thị Section Đối tác (Theme Options)",
+            "name": "show_home_6",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_home_tab_home_7",
+            "label": "Section 7: Tin tức & Sự kiện",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_home_home_7_show",
+            "label": "Hiển thị Section Tin tức & Sự kiện",
+            "name": "show_home_7",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_home_home_7_stroke",
+            "label": "Chữ nền (Stroke)",
+            "name": "home_7_stroke",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_7_title",
+            "label": "Tiêu đề Section",
+            "name": "home_7_title",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_7_cats",
+            "label": "Danh mục Tin tức hiển thị",
+            "name": "home_7_cats",
+            "type": "taxonomy",
+            "taxonomy": "category",
+            "field_type": "checkbox",
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "object",
+            "multiple": 0,
+            "allow_null": 0
+        },
+        {
+            "key": "field_home_home_7_all_link",
+            "label": "Nút Xem tất cả tin tức",
+            "name": "home_7_all_link",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_home_tab_home_8",
+            "label": "Section 8: Phát triển bền vững",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_home_home_8_show",
+            "label": "Hiển thị Section Phát triển bền vững",
+            "name": "show_home_8",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_home_home_8_bg",
+            "label": "Ảnh nền (Desktop)",
+            "name": "home_8_bg",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_home_home_8_bg_mobile",
+            "label": "Ảnh nền (Mobile - tùy chọn)",
+            "name": "home_8_bg_mobile",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_home_home_8_title",
+            "label": "Tiêu đề",
+            "name": "home_8_title",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_8_desc",
+            "label": "Mô tả",
+            "name": "home_8_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_home_home_8_link",
+            "label": "Nút / Liên kết",
+            "name": "home_8_link",
+            "type": "link",
+            "return_format": "array"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "template-home.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

@@ -18,7 +18,7 @@ add_action('init', function () {
 		'icon'               => 'dashicons-building',
 		'menu_position'      => 6,
 		'supports'           => array('title', 'editor', 'excerpt', 'thumbnail'),
-		'taxonomies'         => array('project_cat'),
+		'taxonomies'         => array('project_cat', 'project_status'),
 		'has_archive'        => false,
 		'exclude_from_search'=> false,
 	));
@@ -28,6 +28,14 @@ add_action('init', function () {
 		'singular_name' => __('Danh mục dự án', 'canhcamtheme'),
 		'object_type'   => array('project'),
 		'slug'          => 'danh-muc-du-an',
+		'hierarchical'  => true,
+	));
+
+	create_taxonomy('project_status', array(
+		'name'          => __('Trạng thái dự án', 'canhcamtheme'),
+		'singular_name' => __('Trạng thái dự án', 'canhcamtheme'),
+		'object_type'   => array('project'),
+		'slug'          => 'trang-thai-du-an',
 		'hierarchical'  => true,
 	));
 

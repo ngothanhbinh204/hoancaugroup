@@ -1,0 +1,115 @@
+{
+    "key": "group_cpt_recruitment",
+    "title": "Tuyển dụng: Chi tiết tin",
+    "fields": [
+        {
+            "key": "field_recruitment_tab_content",
+            "label": "Nội dung tuyển dụng",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_recruitment_sections",
+            "label": "Các mục mô tả (Mô tả, Yêu cầu, Quyền lợi...)",
+            "name": "recruitment_sections",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm mục",
+            "sub_fields": [
+                {
+                    "key": "field_recruitment_sections_item_title",
+                    "label": "Tiêu đề mục",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_recruitment_sections_item_content",
+                    "label": "Nội dung",
+                    "name": "item_content",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 0,
+                    "delay": 0
+                }
+            ]
+        },
+        {
+            "key": "field_recruitment_tab_info",
+            "label": "Thông tin cơ bản & Form",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_recruitment_infos",
+            "label": "Danh sách thông tin cơ bản",
+            "name": "recruitment_infos",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm thông tin",
+            "sub_fields": [
+                {
+                    "key": "field_recruitment_infos_item_icon",
+                    "label": "Icon (SVG/Ảnh)",
+                    "name": "item_icon",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all"
+                },
+                {
+                    "key": "field_recruitment_infos_item_icon_name",
+                    "label": "Material Icon",
+                    "name": "item_icon_name",
+                    "type": "text"
+                },
+                {
+                    "key": "field_recruitment_infos_item_label",
+                    "label": "Nhãn",
+                    "name": "item_label",
+                    "type": "text"
+                },
+                {
+                    "key": "field_recruitment_infos_item_value",
+                    "label": "Giá trị",
+                    "name": "item_value",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_recruitment_cf7_shortcode",
+            "label": "Shortcode CF7 riêng (để trống dùng Theme Options)",
+            "name": "recruitment_cf7_shortcode",
+            "type": "text"
+        },
+        {
+            "key": "field_recruitment_form_file",
+            "label": "File Form ứng tuyển riêng (để trống dùng Theme Options)",
+            "name": "recruitment_form_file",
+            "type": "file",
+            "return_format": "array",
+            "library": "all"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "recruitment"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

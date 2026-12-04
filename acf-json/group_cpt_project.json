@@ -1,0 +1,497 @@
+{
+    "key": "group_cpt_project",
+    "title": "Dự án: Thông tin chi tiết",
+    "fields": [
+        {
+            "key": "field_project_tab_general",
+            "label": "Thông tin chung & Bộ sưu tập",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_location",
+            "label": "Vị trí / Địa điểm dự án",
+            "name": "project_location",
+            "type": "text"
+        },
+        {
+            "key": "field_project_collection_decor",
+            "label": "Ảnh / SVG Decor (khi hiển thị ở Bộ sưu tập)",
+            "name": "project_collection_decor",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "thumbnail",
+            "library": "all"
+        },
+        {
+            "key": "field_project_collection_infos",
+            "label": "Thông số nhanh (Bộ sưu tập)",
+            "name": "project_collection_infos",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm thông số",
+            "sub_fields": [
+                {
+                    "key": "field_project_collection_infos_item_icon_name",
+                    "label": "Material Icon",
+                    "name": "item_icon_name",
+                    "type": "text"
+                },
+                {
+                    "key": "field_project_collection_infos_item_value",
+                    "label": "Giá trị",
+                    "name": "item_value",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_project_tab_detail_1",
+            "label": "Detail 1: Tổng quan",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_show_detail_1",
+            "label": "Hiển thị Tổng quan",
+            "name": "show_project_detail_1",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_detail_1_title",
+            "label": "Tiêu đề",
+            "name": "project_detail_1_title",
+            "type": "text"
+        },
+        {
+            "key": "field_project_detail_1_desc",
+            "label": "Mô tả",
+            "name": "project_detail_1_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_project_detail_1_image",
+            "label": "Hình ảnh",
+            "name": "project_detail_1_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_project_detail_1_infos",
+            "label": "Thông số tổng quan",
+            "name": "project_detail_1_infos",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm thông số",
+            "sub_fields": [
+                {
+                    "key": "field_project_detail_1_infos_item_icon",
+                    "label": "Icon (SVG/Ảnh)",
+                    "name": "item_icon",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all"
+                },
+                {
+                    "key": "field_project_detail_1_infos_item_icon_name",
+                    "label": "Material Icon",
+                    "name": "item_icon_name",
+                    "type": "text"
+                },
+                {
+                    "key": "field_project_detail_1_infos_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_project_detail_1_infos_item_value",
+                    "label": "Giá trị",
+                    "name": "item_value",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_project_tab_detail_2",
+            "label": "Detail 2: Vị trí",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_show_detail_2",
+            "label": "Hiển thị Vị trí",
+            "name": "show_project_detail_2",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_detail_2_image",
+            "label": "Ảnh bản đồ / vị trí",
+            "name": "project_detail_2_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_project_detail_2_title",
+            "label": "Tiêu đề",
+            "name": "project_detail_2_title",
+            "type": "text"
+        },
+        {
+            "key": "field_project_detail_2_desc",
+            "label": "Mô tả vị trí",
+            "name": "project_detail_2_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_project_detail_2_infos",
+            "label": "Khoảng cách kết nối",
+            "name": "project_detail_2_infos",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm địa điểm",
+            "sub_fields": [
+                {
+                    "key": "field_project_detail_2_infos_item_title",
+                    "label": "Địa điểm",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_project_detail_2_infos_item_value",
+                    "label": "Khoảng cách",
+                    "name": "item_value",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_project_tab_detail_3",
+            "label": "Detail 3: Sản phẩm",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_show_detail_3",
+            "label": "Hiển thị Sản phẩm",
+            "name": "show_project_detail_3",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_detail_3_title",
+            "label": "Tiêu đề",
+            "name": "project_detail_3_title",
+            "type": "text"
+        },
+        {
+            "key": "field_project_detail_3_tabs",
+            "label": "Các loại sản phẩm (Tabs)",
+            "name": "project_detail_3_tabs",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm loại sản phẩm",
+            "sub_fields": [
+                {
+                    "key": "field_project_detail_3_tabs_item_title",
+                    "label": "Tên Tab",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_project_detail_3_tabs_item_gallery",
+                    "label": "Gallery ảnh",
+                    "name": "item_gallery",
+                    "type": "gallery",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                }
+            ]
+        },
+        {
+            "key": "field_project_tab_detail_4",
+            "label": "Detail 4: Tiện ích",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_show_detail_4",
+            "label": "Hiển thị Tiện ích",
+            "name": "show_project_detail_4",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_detail_4_title",
+            "label": "Tiêu đề",
+            "name": "project_detail_4_title",
+            "type": "text"
+        },
+        {
+            "key": "field_project_detail_4_tabs",
+            "label": "Nhóm tiện ích (Tabs)",
+            "name": "project_detail_4_tabs",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm nhóm tiện ích",
+            "sub_fields": [
+                {
+                    "key": "field_project_detail_4_tabs_item_title",
+                    "label": "Tên Tab (vd: NỘI KHU / NGOẠI KHU)",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_project_detail_4_tabs_item_gallery",
+                    "label": "Gallery ảnh",
+                    "name": "item_gallery",
+                    "type": "gallery",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_project_detail_4_tabs_item_amenities",
+                    "label": "Danh sách tiện ích",
+                    "name": "item_amenities",
+                    "type": "repeater",
+                    "layout": "table",
+                    "button_label": "Thêm tiện ích",
+                    "sub_fields": [
+                        {
+                            "key": "field_project_detail_4_amenities_icon_name",
+                            "label": "Material Icon",
+                            "name": "item_icon_name",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_project_detail_4_amenities_title",
+                            "label": "Tên tiện ích",
+                            "name": "item_title",
+                            "type": "text"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_project_tab_detail_5",
+            "label": "Detail 5: Đội ngũ phát triển",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_show_detail_5",
+            "label": "Hiển thị Đội ngũ phát triển",
+            "name": "show_project_detail_5",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_detail_5_title",
+            "label": "Tiêu đề",
+            "name": "project_detail_5_title",
+            "type": "text"
+        },
+        {
+            "key": "field_project_detail_5_items",
+            "label": "Danh sách đối tác phát triển",
+            "name": "project_detail_5_items",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm đối tác",
+            "sub_fields": [
+                {
+                    "key": "field_project_detail_5_items_item_title",
+                    "label": "Vai trò",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_project_detail_5_items_item_image",
+                    "label": "Logo",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all"
+                }
+            ]
+        },
+        {
+            "key": "field_project_tab_detail_6",
+            "label": "Detail 6: Thư viện",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_show_detail_6",
+            "label": "Hiển thị Thư viện",
+            "name": "show_project_detail_6",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_detail_6_title",
+            "label": "Tiêu đề Thư viện",
+            "name": "project_detail_6_title",
+            "type": "text"
+        },
+        {
+            "key": "field_project_detail_6_gallery",
+            "label": "Tab Hình ảnh",
+            "name": "project_detail_6_gallery",
+            "type": "gallery",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_project_detail_6_videos",
+            "label": "Tab Video",
+            "name": "project_detail_6_videos",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm video",
+            "sub_fields": [
+                {
+                    "key": "field_project_detail_6_videos_item_image",
+                    "label": "Ảnh đại diện",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all"
+                },
+                {
+                    "key": "field_project_detail_6_videos_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_project_detail_6_videos_item_url",
+                    "label": "Link Video (YouTube/MP4)",
+                    "name": "item_url",
+                    "type": "url"
+                }
+            ]
+        },
+        {
+            "key": "field_project_detail_6_docs",
+            "label": "Tab Tài liệu",
+            "name": "project_detail_6_docs",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm tài liệu",
+            "sub_fields": [
+                {
+                    "key": "field_project_detail_6_docs_item_title",
+                    "label": "Tên tài liệu",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_project_detail_6_docs_item_file",
+                    "label": "File tải về",
+                    "name": "item_file",
+                    "type": "file",
+                    "return_format": "array",
+                    "library": "all"
+                }
+            ]
+        },
+        {
+            "key": "field_project_detail_6_progress",
+            "label": "Tab Tiến độ",
+            "name": "project_detail_6_progress",
+            "type": "gallery",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_project_tab_detail_7",
+            "label": "Detail 7: Tin tức liên quan",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_project_show_detail_7",
+            "label": "Hiển thị Tin tức liên quan",
+            "name": "show_project_detail_7",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_project_detail_7_posts",
+            "label": "Chọn tin tức liên quan",
+            "name": "project_detail_7_posts",
+            "type": "relationship",
+            "post_type": [
+                "post"
+            ],
+            "taxonomy": "",
+            "filters": [
+                "search",
+                "taxonomy"
+            ],
+            "return_format": "id"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "project"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

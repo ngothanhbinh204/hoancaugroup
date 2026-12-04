@@ -8,8 +8,6 @@
 $args = wp_parse_args(
 	isset($args) && is_array($args) ? $args : array(),
 	array(
-		'wrapper_class' => 'home-6',
-		'wrapper_id'    => 'home-6',
 		'stroke'        => canhcam_get_option('opt_partner_stroke', 'partners'),
 		'title'         => canhcam_get_option('opt_partner_title', __('đối tác của chúng tôi', 'canhcamtheme')),
 		'items'         => canhcam_get_option('opt_partner_items', array()),
@@ -20,8 +18,7 @@ if (empty($args['items']) || !is_array($args['items'])) {
 	return;
 }
 ?>
-<section class="<?php echo esc_attr($args['wrapper_class']); ?>"<?php echo !empty($args['wrapper_id']) ? ' id="' . esc_attr($args['wrapper_id']) . '"' : ''; ?>>
-	<section class="section-partner xl:rem:pt-[120px] xl:pb-20 py-10 bg-[#FFF9EE] relative overflow-hidden">
+<section class="section-partner xl:rem:pt-[120px] xl:pb-20 py-10 bg-[#FFF9EE] relative overflow-hidden">
 		<div class="container-160 relative z-1">
 			<div class="wrap-heading flex-center text-center mb-base">
 				<div class="wrap-title">
@@ -103,4 +100,3 @@ if (empty($args['items']) || !is_array($args['items'])) {
 			</div>
 		</div>
 	</section>
-</section>

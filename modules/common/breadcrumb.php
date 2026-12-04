@@ -8,11 +8,12 @@
 $args = wp_parse_args(
 	isset($args) && is_array($args) ? $args : array(),
 	array(
-		'class' => 'global-breadcrumb',
+		'class' => '',
 	)
 );
+$extra_class = ($args['class'] !== '' && $args['class'] !== 'global-breadcrumb') ? ' ' . $args['class'] : '';
 ?>
-<section class="<?php echo esc_attr($args['class']); ?>">
+<section class="global-breadcrumb">
 	<div class="container-160">
 		<?php if (function_exists('rank_math_the_breadcrumbs')) : ?>
 			<?php rank_math_the_breadcrumbs(); ?>

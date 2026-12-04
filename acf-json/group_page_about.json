@@ -1,0 +1,522 @@
+{
+    "key": "group_page_about",
+    "title": "Trang Giới thiệu",
+    "fields": [
+        {
+            "key": "field_about_tab_menu_spy",
+            "label": "Menu Spy",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_show_menu_spy",
+            "label": "Hiển thị Menu Spy",
+            "name": "show_about_menu_spy",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_about_menu_spy",
+            "label": "Danh sách điều hướng Menu Spy",
+            "name": "about_menu_spy",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm mục điều hướng",
+            "sub_fields": [
+                {
+                    "key": "field_about_menu_spy_item_title",
+                    "label": "Tiêu đề hiển thị",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_about_menu_spy_item_id",
+                    "label": "ID Section đích (không có #)",
+                    "name": "item_id",
+                    "type": "text",
+                    "instructions": "Ví dụ: gioi-thieu, tam-nhin-su-menh"
+                }
+            ]
+        },
+        {
+            "key": "field_about_tab_about_1",
+            "label": "About 1: Giới thiệu",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_show_about_1",
+            "label": "Hiển thị About 1",
+            "name": "show_about_1",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_about_about_1_section_id",
+            "label": "ID Section",
+            "name": "about_1_section_id",
+            "type": "text",
+            "default_value": "gioi-thieu"
+        },
+        {
+            "key": "field_about_about_1_title",
+            "label": "Tiêu đề",
+            "name": "about_1_title",
+            "type": "text"
+        },
+        {
+            "key": "field_about_about_1_desc",
+            "label": "Nội dung mô tả",
+            "name": "about_1_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_about_about_1_image",
+            "label": "Hình ảnh",
+            "name": "about_1_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_about_tab_about_2",
+            "label": "About 2: Tầm nhìn - Sứ mệnh",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_show_about_2",
+            "label": "Hiển thị About 2",
+            "name": "show_about_2",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_about_about_2_section_id",
+            "label": "ID Section",
+            "name": "about_2_section_id",
+            "type": "text",
+            "default_value": "tam-nhin-su-menh"
+        },
+        {
+            "key": "field_about_about_2_title",
+            "label": "Tiêu đề",
+            "name": "about_2_title",
+            "type": "text"
+        },
+        {
+            "key": "field_about_about_2_items",
+            "label": "Danh sách Tầm nhìn / Sứ mệnh",
+            "name": "about_2_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm mục",
+            "sub_fields": [
+                {
+                    "key": "field_about_about_2_items_item_image",
+                    "label": "Hình ảnh",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_about_about_2_items_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_about_about_2_items_item_desc",
+                    "label": "Mô tả",
+                    "name": "item_desc",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_about_about_2_items_item_link",
+                    "label": "Liên kết (tùy chọn)",
+                    "name": "item_link",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        },
+        {
+            "key": "field_about_tab_about_3",
+            "label": "About 3: Giá trị cốt lõi",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_show_about_3",
+            "label": "Hiển thị About 3",
+            "name": "show_about_3",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_about_about_3_section_id",
+            "label": "ID Section",
+            "name": "about_3_section_id",
+            "type": "text",
+            "default_value": "gia-tri-cot-loi"
+        },
+        {
+            "key": "field_about_about_3_title",
+            "label": "Tiêu đề",
+            "name": "about_3_title",
+            "type": "text"
+        },
+        {
+            "key": "field_about_about_3_desc",
+            "label": "Mô tả",
+            "name": "about_3_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_about_about_3_items",
+            "label": "Danh sách Giá trị cốt lõi",
+            "name": "about_3_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm giá trị",
+            "sub_fields": [
+                {
+                    "key": "field_about_about_3_items_item_image",
+                    "label": "Hình ảnh",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_about_about_3_items_item_letter",
+                    "label": "Chữ cái đại diện",
+                    "name": "item_letter",
+                    "type": "text"
+                },
+                {
+                    "key": "field_about_about_3_items_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_about_about_3_items_item_desc",
+                    "label": "Mô tả",
+                    "name": "item_desc",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                }
+            ]
+        },
+        {
+            "key": "field_about_tab_about_4",
+            "label": "About 4: Lịch sử hình thành",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_show_about_4",
+            "label": "Hiển thị About 4",
+            "name": "show_about_4",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_about_about_4_section_id",
+            "label": "ID Section",
+            "name": "about_4_section_id",
+            "type": "text",
+            "default_value": "lich-su-hinh-thanh"
+        },
+        {
+            "key": "field_about_about_4_title",
+            "label": "Tiêu đề",
+            "name": "about_4_title",
+            "type": "text"
+        },
+        {
+            "key": "field_about_about_4_items",
+            "label": "Các cột mốc lịch sử",
+            "name": "about_4_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm cột mốc",
+            "sub_fields": [
+                {
+                    "key": "field_about_about_4_items_item_year",
+                    "label": "Năm / Mốc thời gian",
+                    "name": "item_year",
+                    "type": "text"
+                },
+                {
+                    "key": "field_about_about_4_items_item_image",
+                    "label": "Hình ảnh",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_about_about_4_items_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_about_about_4_items_item_desc",
+                    "label": "Mô tả",
+                    "name": "item_desc",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                }
+            ]
+        },
+        {
+            "key": "field_about_tab_about_5",
+            "label": "About 5: Hệ sinh thái",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_show_about_5",
+            "label": "Hiển thị About 5",
+            "name": "show_about_5",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_about_about_5_section_id",
+            "label": "ID Section",
+            "name": "about_5_section_id",
+            "type": "text",
+            "default_value": "he-sinh-thai"
+        },
+        {
+            "key": "field_about_about_5_title",
+            "label": "Tiêu đề",
+            "name": "about_5_title",
+            "type": "text"
+        },
+        {
+            "key": "field_about_about_5_desc",
+            "label": "Mô tả",
+            "name": "about_5_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_about_about_5_video",
+            "label": "Video (MP4/WebM)",
+            "name": "about_5_video",
+            "type": "file",
+            "return_format": "array",
+            "library": "all",
+            "mime_types": "mp4,webm"
+        },
+        {
+            "key": "field_about_about_5_poster",
+            "label": "Ảnh Poster / Dự phòng",
+            "name": "about_5_poster",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_about_about_5_link",
+            "label": "Liên kết (tùy chọn)",
+            "name": "about_5_link",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_about_tab_about_6",
+            "label": "About 6: Giải thưởng",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_show_about_6",
+            "label": "Hiển thị About 6",
+            "name": "show_about_6",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_about_about_6_section_id",
+            "label": "ID Section",
+            "name": "about_6_section_id",
+            "type": "text",
+            "default_value": "giai-thuong"
+        },
+        {
+            "key": "field_about_about_6_bg_image",
+            "label": "Ảnh nền Section",
+            "name": "about_6_bg_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_about_about_6_subtitle",
+            "label": "Phụ đề nhỏ",
+            "name": "about_6_subtitle",
+            "type": "text"
+        },
+        {
+            "key": "field_about_about_6_title",
+            "label": "Tiêu đề",
+            "name": "about_6_title",
+            "type": "text"
+        },
+        {
+            "key": "field_about_about_6_desc",
+            "label": "Mô tả",
+            "name": "about_6_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_about_about_6_items",
+            "label": "Danh sách Giải thưởng",
+            "name": "about_6_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm giải thưởng",
+            "sub_fields": [
+                {
+                    "key": "field_about_about_6_items_item_image",
+                    "label": "Ảnh chứng nhận / Logo",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_about_about_6_items_item_cup_image",
+                    "label": "Ảnh Cúp giải thưởng",
+                    "name": "item_cup_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all"
+                },
+                {
+                    "key": "field_about_about_6_items_item_title",
+                    "label": "Tiêu đề giải thưởng",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_about_about_6_items_item_desc",
+                    "label": "Mô tả",
+                    "name": "item_desc",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_about_about_6_items_item_link",
+                    "label": "Liên kết (tùy chọn)",
+                    "name": "item_link",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        },
+        {
+            "key": "field_about_tab_about_7",
+            "label": "About 7: Đối tác (Dùng chung)",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_show_about_7",
+            "label": "Hiển thị mục Đối tác",
+            "name": "show_about_7",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_about_about_7_section_id",
+            "label": "ID Section",
+            "name": "about_7_section_id",
+            "type": "text",
+            "default_value": "doi-tac"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/template-about.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

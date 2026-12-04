@@ -9,7 +9,9 @@
             "type": "select",
             "choices": {
                 "default": "Banner Default (Trang trong)",
-                "home_slide": "Banner Slide (Trang chủ - Swiper)"
+                "home_slide": "Banner Slide (Trang chủ - Swiper)",
+                "about": "Banner Giới thiệu (Năm + Subtitle)",
+                "project": "Banner Dự án (2 Panel Intro/Main)"
             },
             "default_value": "default",
             "allow_null": 0,
@@ -80,11 +82,51 @@
             "delay": 0
         },
         {
+            "key": "field_cpt_banner_about_year",
+            "label": "Năm / Số nổi bật (Banner Giới thiệu)",
+            "name": "banner_about_year",
+            "type": "text",
+            "instructions": "Ví dụ: 33 NĂM (hiển thị ở page-banner-about)"
+        },
+        {
+            "key": "field_cpt_banner_about_subtitle",
+            "label": "Phụ đề (Banner Giới thiệu)",
+            "name": "banner_about_subtitle",
+            "type": "text",
+            "instructions": "Ví dụ: HÌNH THÀNH & PHÁT TRIỂN"
+        },
+        {
             "key": "field_cpt_banner_link",
             "label": "Nút / Liên kết CTA",
             "name": "banner_link",
             "type": "link",
             "return_format": "array"
+        },
+        {
+            "key": "field_cpt_banner_project_intro_title",
+            "label": "Tiêu đề Intro (Banner Dự án)",
+            "name": "banner_project_intro_title",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_cpt_banner_project_main_title",
+            "label": "Tiêu đề Main (Banner Dự án)",
+            "name": "banner_project_main_title",
+            "type": "text"
+        },
+        {
+            "key": "field_cpt_banner_project_main_desc",
+            "label": "Mô tả Main (Banner Dự án)",
+            "name": "banner_project_main_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
         }
     ],
     "location": [

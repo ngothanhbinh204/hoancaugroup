@@ -32,6 +32,12 @@ function canhcam_style()
 	wp_enqueue_style('frontend-style-fonts', THEME_URI . '/styles/fonts.min.css', array(), GENERATE_VERSION);
 	wp_enqueue_style('frontend-style-main', THEME_URI . '/styles/main.min.css', array(), GENERATE_VERSION);
 
+	wp_enqueue_script('canhcam-project-filter', THEME_URI . '/scripts/modules/project-filter.js', array(), GENERATE_VERSION, true);
+	wp_localize_script('canhcam-project-filter', 'canhcamAjax', array(
+		'ajaxUrl' => admin_url('admin-ajax.php'),
+		'nonce'   => wp_create_nonce('canhcam_ajax_nonce'),
+	));
+
 	/**
 	 * Script
 	 */

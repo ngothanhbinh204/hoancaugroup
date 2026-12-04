@@ -1,0 +1,283 @@
+{
+    "key": "group_page_sustainable_development",
+    "title": "Trang Phát triển bền vững",
+    "fields": [
+        {
+            "key": "field_sd_tab_sd_1",
+            "label": "SD 1: ESG & Tổng quan",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_sd_show_sd_1",
+            "label": "Hiển thị SD 1",
+            "name": "show_sd_1",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_sd_sd_1_items",
+            "label": "Danh sách trụ cột ESG",
+            "name": "sd_1_items",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm mục ESG",
+            "sub_fields": [
+                {
+                    "key": "field_sd_sd_1_items_item_title",
+                    "label": "Chữ cái / Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_sd_sd_1_items_item_value",
+                    "label": "Nhãn tiếng Anh / Phụ đề",
+                    "name": "item_value",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_sd_sd_1_title",
+            "label": "Tiêu đề tổng quan",
+            "name": "sd_1_title",
+            "type": "text"
+        },
+        {
+            "key": "field_sd_sd_1_content",
+            "label": "Nội dung tổng quan",
+            "name": "sd_1_content",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_sd_tab_sd_2",
+            "label": "SD 2: Thông điệp",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_sd_show_sd_2",
+            "label": "Hiển thị SD 2",
+            "name": "show_sd_2",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_sd_sd_2_title",
+            "label": "Tiêu đề",
+            "name": "sd_2_title",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_sd_sd_2_content",
+            "label": "Nội dung",
+            "name": "sd_2_content",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_sd_sd_2_image",
+            "label": "Hình ảnh",
+            "name": "sd_2_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_sd_tab_sd_3",
+            "label": "SD 3: Mục tiêu giá trị",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_sd_show_sd_3",
+            "label": "Hiển thị SD 3",
+            "name": "show_sd_3",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_sd_sd_3_image",
+            "label": "Ảnh nền",
+            "name": "sd_3_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_sd_sd_3_title",
+            "label": "Tiêu đề",
+            "name": "sd_3_title",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_sd_sd_3_content",
+            "label": "Nội dung",
+            "name": "sd_3_content",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_sd_tab_sd_4",
+            "label": "SD 4: Trụ cột bền vững",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_sd_show_sd_4",
+            "label": "Hiển thị SD 4",
+            "name": "show_sd_4",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_sd_sd_4_items",
+            "label": "Danh sách trụ cột",
+            "name": "sd_4_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm trụ cột",
+            "sub_fields": [
+                {
+                    "key": "field_sd_sd_4_items_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_sd_sd_4_items_item_desc",
+                    "label": "Mô tả",
+                    "name": "item_desc",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_sd_sd_4_items_item_image",
+                    "label": "Hình ảnh",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                }
+            ]
+        },
+        {
+            "key": "field_sd_tab_sd_5",
+            "label": "SD 5: Lộ trình & Tài liệu",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_sd_show_sd_5",
+            "label": "Hiển thị SD 5",
+            "name": "show_sd_5",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_sd_sd_5_items",
+            "label": "Danh sách lộ trình / báo cáo",
+            "name": "sd_5_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm mục",
+            "sub_fields": [
+                {
+                    "key": "field_sd_sd_5_items_item_image",
+                    "label": "Hình ảnh",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_sd_sd_5_items_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_sd_sd_5_items_item_desc",
+                    "label": "Mô tả",
+                    "name": "item_desc",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_sd_sd_5_items_item_file",
+                    "label": "File tải về (PDF/Tài liệu)",
+                    "name": "item_file",
+                    "type": "file",
+                    "return_format": "array",
+                    "library": "all"
+                },
+                {
+                    "key": "field_sd_sd_5_items_item_link",
+                    "label": "Hoặc Liên kết tải về",
+                    "name": "item_link",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/template-sustainable-development.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

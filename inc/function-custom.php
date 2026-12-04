@@ -119,4 +119,67 @@ function canhcam_render_cf7_shortcode($shortcode, $form_class = '')
 	return $output;
 }
 
+/**
+ * Dynamically populate Contact Form 7 select[name="project-interest"] with published projects.
+ *
+ * @param array $tag CF7 form tag array.
+ * @return array
+ */
+add_filter('wpcf7_form_tag', function ($tag) {
+	if (!is_array($tag) || empty($tag['name']) || $tag['name'] !== 'project-interest') {
+		return $tag;
+	}
+
+	$project_ids = get_posts(array(
+		'post_type'              => 'project',
+		'post_status'            => 'publish',
+		'posts_per_page'         => -1,
+		'orderby'                => 'menu_order title',
+		'order'                  => 'ASC',
+		'fields'                 => 'ids',
+		'no_found_rows'          => true,
+		'ignore_sticky_posts'    => true,
+		'update_post_meta_cache' => false,
+		'update_post_term_cache' => false,
+	));
+
+	if (empty($project_ids)) {
+		return $tag;
+	}
+
+	$has_first_as_label = in_array('first_as_label', (array) $tag['options'], true);
+	$placeholder_label  = ($has_first_as_label && !empty($tag['values'][0])) ? $tag['values'][0] : __('Chọn dự án', 'canhcamtheme');
+
+	$values = array();
+	$labels = array();
+	if ($has_first_as_label) {
+		$values[] = '';
+		$labels[] = $placeholder_label;
+	}
+
+	foreach ($project_ids as $pid) {
+		$title    = get_the_title($pid);
+		$values[] = $title;
+		$labels[] = $title;
+	}
+
+	$tag['values']     = $values;
+	$tag['labels']     = $labels;
+	$tag['raw_values'] = $values;
+
+	return $tag;
+}, 10, 1);
+
+/**
+ * Restrict front-end search to all public post types except banner and page.
+ *
+ * @param WP_Query $query Main query instance.
+ * @return void
+ */
+add_action('pre_get_posts', function ($query) {
+	if (!is_admin() && $query->is_main_query() && $query->is_search()) {
+		$query->set('post_type', array('post', 'project', 'industry', 'recruitment'));
+	}
+});
+
 ?>

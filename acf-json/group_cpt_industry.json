@@ -1,0 +1,153 @@
+{
+    "key": "group_cpt_industry",
+    "title": "Lĩnh vực: Chi tiết",
+    "fields": [
+        {
+            "key": "field_industry_tab_detail_1",
+            "label": "Giới thiệu & Lĩnh vực chi tiết",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_industry_show_detail_1",
+            "label": "Hiển thị mục Giới thiệu & Lĩnh vực",
+            "name": "show_detail_1",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_industry_detail_1_title",
+            "label": "Tiêu đề lớn (tùy chọn, mặc định lấy Tên bài)",
+            "name": "detail_1_title",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_industry_detail_1_subtitle",
+            "label": "Phụ đề",
+            "name": "detail_1_subtitle",
+            "type": "text"
+        },
+        {
+            "key": "field_industry_detail_1_gallery",
+            "label": "Gallery ảnh Intro (Slider)",
+            "name": "detail_1_gallery",
+            "type": "gallery",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_industry_detail_1_desc",
+            "label": "Mô tả chi tiết",
+            "name": "detail_1_desc",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_industry_detail_1_items",
+            "label": "Danh sách lĩnh vực thành phần",
+            "name": "detail_1_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm hạng mục",
+            "sub_fields": [
+                {
+                    "key": "field_industry_detail_1_items_item_gallery",
+                    "label": "Gallery ảnh (Fade Slider)",
+                    "name": "item_gallery",
+                    "type": "gallery",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_industry_detail_1_items_item_title",
+                    "label": "Tiêu đề",
+                    "name": "item_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_industry_detail_1_items_item_desc",
+                    "label": "Mô tả",
+                    "name": "item_desc",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_industry_detail_1_items_item_link",
+                    "label": "Liên kết (tùy chọn)",
+                    "name": "item_link",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        },
+        {
+            "key": "field_industry_tab_detail_2",
+            "label": "Dự án nổi bật",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_industry_show_detail_2",
+            "label": "Hiển thị Dự án nổi bật",
+            "name": "show_detail_2",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_industry_detail_2_title",
+            "label": "Tiêu đề Dự án nổi bật",
+            "name": "detail_2_title",
+            "type": "text",
+            "default_value": "dự án nổi bật"
+        },
+        {
+            "key": "field_industry_detail_2_projects",
+            "label": "Chọn dự án nổi bật",
+            "name": "detail_2_projects",
+            "type": "relationship",
+            "post_type": [
+                "project"
+            ],
+            "taxonomy": "",
+            "filters": [
+                "search",
+                "taxonomy"
+            ],
+            "return_format": "id"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "industry"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

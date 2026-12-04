@@ -17,6 +17,9 @@ $body_extra  = function_exists('get_field') ? (string) get_field('add_class_body
 	<meta http-equiv="X-UA-Compatible" content="ie=edge">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24..48,100..700,0..1,-50..200" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet">
 
 	<?php wp_head(); ?>
 	<?php echo canhcam_get_option('field_config_head', ''); ?>
@@ -101,4 +104,15 @@ $body_extra  = function_exists('get_field') ? (string) get_field('add_class_body
 			</div>
 		</div>
 	</header>
+	<div class="header-search-form">
+		<div class="close flex items-center justify-center absolute top-0 right-0 bg-white text-3xl cursor-pointer w-12.5 h-12.5" role="button" tabindex="0" aria-label="<?php echo esc_attr__('Đóng tìm kiếm', 'canhcamtheme'); ?>"><i class="fa-light fa-xmark"></i></div>
+		<div class="container">
+			<div class="wrap-form-search-product">
+				<form role="search" method="get" action="<?php echo esc_url(home_url('/')); ?>" class="productsearchbox">
+					<input type="text" name="s" value="<?php echo esc_attr(get_search_query()); ?>" placeholder="<?php echo esc_attr__('Tìm kiếm thông tin', 'canhcamtheme'); ?>">
+					<button type="submit" aria-label="<?php echo esc_attr__('Tìm kiếm', 'canhcamtheme'); ?>"><i class="fa-light fa-magnifying-glass"></i></button>
+				</form>
+			</div>
+		</div>
+	</div>
 	<main>

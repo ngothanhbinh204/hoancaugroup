@@ -1,0 +1,33 @@
+/* Preserve the contact design around Contact Form 7's acceptance wrappers. */
+.contact .note-agree .wpcf7-list-item {
+  margin: 0;
+}
+
+.contact .note-agree .wpcf7-list-item label,
+.contact .note-agree .wpcf7-list-item-label {
+  display: inline-flex;
+  align-items: center;
+  gap: .625rem;
+  cursor: pointer;
+}
+
+.contact .note-agree input:checked + .wpcf7-list-item-label .fa-square {
+  display: none;
+}
+
+.contact .note-agree input:checked + .wpcf7-list-item-label .fa-square-check {
+  display: inline-block;
+}
+
+.contact .note-agree input:focus-visible + .wpcf7-list-item-label {
+  outline: 2px solid #00316d;
+  outline-offset: 4px;
+}
+
+.contact .form-submit {
+  justify-content: flex-end;
+}
+
+.contact .note-policy {
+  white-space: normal;
+}

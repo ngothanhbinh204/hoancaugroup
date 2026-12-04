@@ -120,6 +120,15 @@ function canhcam_render_cf7_shortcode($shortcode, $form_class = '')
 }
 
 /**
+ * Contact Form 7 adds acceptance wrappers around the contact page's checkbox.
+ */
+add_action('wp_enqueue_scripts', function () {
+	if (is_page_template('templates/template-contact.php')) {
+		wp_enqueue_style('canhcam-contact-form', get_template_directory_uri() . '/styles/contact-form.css', array(), filemtime(get_template_directory() . '/styles/contact-form.css'));
+	}
+}, 30);
+
+/**
  * Dynamically populate Contact Form 7 select[name="project-interest"] with published projects.
  *
  * @param array $tag CF7 form tag array.

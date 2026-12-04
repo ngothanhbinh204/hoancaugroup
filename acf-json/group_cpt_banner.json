@@ -1,0 +1,106 @@
+{
+    "key": "group_cpt_banner",
+    "title": "Banner: Cấu hình chi tiết",
+    "fields": [
+        {
+            "key": "field_cpt_banner_type",
+            "label": "Loại Banner",
+            "name": "banner_type",
+            "type": "select",
+            "choices": {
+                "default": "Banner Default (Trang trong)",
+                "home_slide": "Banner Slide (Trang chủ - Swiper)"
+            },
+            "default_value": "default",
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 1,
+            "return_format": "value"
+        },
+        {
+            "key": "field_cpt_banner_media_type",
+            "label": "Loại Media (cho Slide)",
+            "name": "banner_media_type",
+            "type": "select",
+            "choices": {
+                "image": "Hình ảnh (PC + Mobile)",
+                "video": "Video"
+            },
+            "default_value": "image",
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 1,
+            "return_format": "value"
+        },
+        {
+            "key": "field_cpt_banner_image_pc",
+            "label": "Ảnh Banner PC",
+            "name": "banner_image_pc",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_cpt_banner_image_mobile",
+            "label": "Ảnh Banner Mobile",
+            "name": "banner_image_mobile",
+            "type": "image",
+            "instructions": "Nếu để trống sẽ dùng ảnh Banner PC.",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_cpt_banner_video",
+            "label": "File Video (MP4/WebM)",
+            "name": "banner_video",
+            "type": "file",
+            "return_format": "array",
+            "library": "all",
+            "mime_types": "mp4,webm",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_cpt_banner_media_type",
+                        "operator": "==",
+                        "value": "video"
+                    }
+                ]
+            ]
+        },
+        {
+            "key": "field_cpt_banner_title",
+            "label": "Tiêu đề Banner",
+            "name": "banner_title",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_cpt_banner_link",
+            "label": "Nút / Liên kết CTA",
+            "name": "banner_link",
+            "type": "link",
+            "return_format": "array"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "banner"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

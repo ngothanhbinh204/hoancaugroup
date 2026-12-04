@@ -1,14 +1,141 @@
 <?php
-$id_category = get_queried_object()->term_id;
-$taxonomy = get_queried_object()->taxonomy;
-if ($id_category) {
-	$id = $taxonomy . '_' . $id_category;
-} else {
-	$id = get_the_ID();
+/**
+ * Global Banner Module (CPT banner + banner_select_page).
+ *
+ * Supports 2 modes:
+ * - home_slide: Swiper slide banner (video or PC/Mobile image + title + CTA link).
+ * - default: Static inner-page banner (PC/Mobile image + title).
+ *
+ * @package Canhcam
+ */
+
+$args = wp_parse_args(
+	isset($args) && is_array($args) ? $args : array(),
+	array(
+		'banner_posts' => array(),
+		'banner_class' => 'page-banner-default',
+		'force_type'   => '',
+	)
+);
+
+$banner_posts = $args['banner_posts'];
+
+if (empty($banner_posts)) {
+	$queried = get_queried_object();
+	if (!empty($queried->term_id) && !empty($queried->taxonomy)) {
+		$target_id = $queried->taxonomy . '_' . $queried->term_id;
+	} else {
+		$target_id = get_the_ID();
+	}
+	$banner_posts = function_exists('get_field') ? get_field('banner_select_page', $target_id) : array();
 }
-$banner = get_field('banner_select_page', $id);
+
+if (empty($banner_posts) || !is_array($banner_posts)) {
+	return;
+}
+
+$first_banner_id = is_object($banner_posts[0]) ? $banner_posts[0]->ID : absint($banner_posts[0]);
+$detected_type   = function_exists('get_field') ? get_field('banner_type', $first_banner_id) : 'default';
+$banner_type     = !empty($args['force_type']) ? $args['force_type'] : ($detected_type ? $detected_type : 'default');
+
+if ($banner_type === 'home_slide') :
 ?>
-<?php if ($banner) : ?>
-	<?php foreach ($banner as $item) : ?>
-	<?php endforeach; ?>
+	<section class="home-1" id="home-1">
+		<div class="slide relative">
+			<div class="swiper">
+				<div class="swiper-wrapper">
+					<?php foreach ($banner_posts as $item) :
+						$item_id    = is_object($item) ? $item->ID : absint($item);
+						$media_type = get_field('banner_media_type', $item_id);
+						$img_pc     = get_field('banner_image_pc', $item_id);
+						$img_mb     = get_field('banner_image_mobile', $item_id);
+						$video      = get_field('banner_video', $item_id);
+						$title      = get_field('banner_title', $item_id);
+						$link       = get_field('banner_link', $item_id);
+						$link_url   = !empty($link['url']) ? $link['url'] : '#';
+						$link_title = !empty($link['title']) ? $link['title'] : __('Tìm hiểu thêm', 'canhcamtheme');
+						$link_tgt   = !empty($link['target']) ? $link['target'] : '';
+					?>
+						<div class="swiper-slide">
+							<div class="home-1-banner relative">
+								<a class="img-ratio ratio:pt-[960_1920] block lozad" href="<?php echo esc_url($link_url); ?>"<?php echo $link_tgt ? ' target="' . esc_attr($link_tgt) . '" rel="noopener"' : ''; ?>>
+									<?php if ($media_type === 'video' && !empty($video['url'])) : ?>
+										<video class="w-full h-full object-cover" src="<?php echo esc_url($video['url']); ?>" autoplay muted loop playsinline></video>
+									<?php else : ?>
+										<?php
+										if (!empty($img_pc)) {
+											echo get_image_attrachment($img_pc, 'image', array(
+												'class' => !empty($img_mb) ? 'w-full h-full object-cover hidden md:block' : 'w-full h-full object-cover',
+												'alt'   => get_the_title($item_id),
+											));
+										}
+										if (!empty($img_mb)) {
+											echo get_image_attrachment($img_mb, 'image', array(
+												'class' => 'w-full h-full object-cover md:hidden',
+												'alt'   => get_the_title($item_id),
+											));
+										}
+										?>
+									<?php endif; ?>
+								</a>
+								<div class="home-1-content">
+									<div class="container-160">
+										<?php if (!empty($title)) : ?>
+											<div class="wrap-content">
+												<div class="title block-title !text-white rem:mb-[26px]"><?php echo wp_kses_post($title); ?></div>
+											</div>
+										<?php endif; ?>
+										<?php if (!empty($link['url'])) : ?>
+											<div class="wrap-btn">
+												<a class="btn btn-primary style-default" href="<?php echo esc_url($link_url); ?>"<?php echo $link_tgt ? ' target="' . esc_attr($link_tgt) . '" rel="noopener"' : ''; ?>>
+													<span><?php echo esc_html($link_title); ?></span>
+													<div class="icon"></div>
+												</a>
+											</div>
+										<?php endif; ?>
+									</div>
+								</div>
+							</div>
+						</div>
+					<?php endforeach; ?>
+				</div>
+			</div>
+			<div class="wrap-button-slide">
+				<div class="btn btn-sw-1 btn-prev"></div>
+				<div class="btn btn-sw-1 btn-next"></div>
+			</div>
+		</div>
+	</section>
+<?php
+else :
+	$img_pc = function_exists('get_field') ? get_field('banner_image_pc', $first_banner_id) : '';
+	$img_mb = function_exists('get_field') ? get_field('banner_image_mobile', $first_banner_id) : '';
+	$title  = function_exists('get_field') ? get_field('banner_title', $first_banner_id) : '';
+	if (empty($img_pc) && empty($img_mb) && empty($title)) {
+		return;
+	}
+?>
+	<section class="<?php echo esc_attr($args['banner_class']); ?>">
+		<div class="img img-ratio ratio:pt-[1080_1920]">
+			<?php
+			if (!empty($img_pc)) {
+				echo get_image_attrachment($img_pc, 'image', array(
+					'class' => !empty($img_mb) ? 'hidden md:block' : '',
+					'alt'   => get_the_title($first_banner_id),
+				));
+			}
+			if (!empty($img_mb)) {
+				echo get_image_attrachment($img_mb, 'image', array(
+					'class' => 'md:hidden',
+					'alt'   => get_the_title($first_banner_id),
+				));
+			}
+			?>
+		</div>
+		<?php if (!empty($title)) : ?>
+			<div class="content">
+				<div class="title block-title !font-bold !text-white rem:max-w-[960px]"><?php echo wp_kses_post($title); ?></div>
+			</div>
+		<?php endif; ?>
+	</section>
 <?php endif; ?>

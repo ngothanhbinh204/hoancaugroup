@@ -474,40 +474,69 @@ function changeAttrImage($url)
 	$image_output = str_replace('class="', 'class="lozad ', $image_output);
 	return $image_output;
 }
-function get_image_attrachment($image, $type = "image")
+function get_image_attrachment($image, $type = "image", $custom_attr = array())
 {
+	$custom_class = !empty($custom_attr['class']) ? trim($custom_attr['class']) : '';
+	$custom_alt   = isset($custom_attr['alt']) ? $custom_attr['alt'] : '';
+	$fallback_url = !empty($custom_attr['fallback_url']) ? $custom_attr['fallback_url'] : '';
+
 	if ($type == "image") {
 		if (!empty($image['ID'])) {
-			$alt = get_post_meta($image['ID'], '_wp_attachment_image_alt', true) != '' ? get_post_meta($image['ID'], '_wp_attachment_image_alt', true) : get_bloginfo('name');
-			$url = wp_get_attachment_image($image['ID'], 'full', '', array('class' => '1', 'alt' => $alt, 'title' => $alt));
+			$alt = $custom_alt !== '' ? $custom_alt : (get_post_meta($image['ID'], '_wp_attachment_image_alt', true) != '' ? get_post_meta($image['ID'], '_wp_attachment_image_alt', true) : get_bloginfo('name'));
+			$class = $custom_class !== '' ? $custom_class : '1';
+			$url = wp_get_attachment_image($image['ID'], 'full', '', array('class' => $class, 'alt' => $alt, 'title' => $alt));
 			return changeAttrImage($url);
-		} else {
-			$url = wp_get_attachment_image($image, 'full', '', array('class' => ''));
+		} elseif (!empty($image) && is_numeric($image)) {
+			$alt = $custom_alt !== '' ? $custom_alt : (get_post_meta($image, '_wp_attachment_image_alt', true) != '' ? get_post_meta($image, '_wp_attachment_image_alt', true) : get_bloginfo('name'));
+			$url = wp_get_attachment_image($image, 'full', '', array('class' => $custom_class, 'alt' => $alt, 'title' => $alt));
 			return changeAttrImage($url);
+		} elseif (!empty($image) && is_string($image)) {
+			$alt_attr = esc_attr($custom_alt !== '' ? $custom_alt : get_bloginfo('name'));
+			$cls_attr = esc_attr(trim('lozad ' . $custom_class));
+			return '<img class="' . $cls_attr . '" data-src="' . esc_url($image) . '" alt="' . $alt_attr . '" />';
+		} elseif ($fallback_url !== '') {
+			$alt_attr = esc_attr($custom_alt !== '' ? $custom_alt : get_bloginfo('name'));
+			$cls_attr = esc_attr(trim('lozad ' . $custom_class));
+			return '<img class="' . $cls_attr . '" data-src="' . esc_url($fallback_url) . '" alt="' . $alt_attr . '" />';
 		}
+		return '';
 	}
 	if ($type == "url") {
 		if (!empty($image['ID'])) {
-			$url = wp_get_attachment_image_url($image['ID'], 'full', '', array('class' => ''));
-			return $url;
-		} else {
-			$url = wp_get_attachment_image_url($image, 'full', '', array('class' => ''));
-			return $url;
+			return wp_get_attachment_image_url($image['ID'], 'full');
+		} elseif (!empty($image) && is_numeric($image)) {
+			return wp_get_attachment_image_url($image, 'full');
+		} elseif (!empty($image) && is_string($image)) {
+			return $image;
 		}
+		return $fallback_url;
 	}
+	return '';
 }
 // get img post
-function get_image_post($id, $type = "image")
+function get_image_post($id, $type = "image", $custom_attr = array())
 {
+	$custom_class = !empty($custom_attr['class']) ? trim($custom_attr['class']) : '';
+	$custom_alt   = isset($custom_attr['alt']) ? $custom_attr['alt'] : '';
+	$fallback_url = !empty($custom_attr['fallback_url']) ? $custom_attr['fallback_url'] : '';
+
 	if ($type == "image") {
-		$alt = get_the_post_thumbnail_caption($id) != '' ? get_the_post_thumbnail_caption($id) : get_the_title($id);
-		$url = get_the_post_thumbnail($id, 'full', array('class' => '', 'alt' => $alt, 'title' => $alt));
-		return changeAttrImage($url);
+		$alt = $custom_alt !== '' ? $custom_alt : (get_the_post_thumbnail_caption($id) != '' ? get_the_post_thumbnail_caption($id) : get_the_title($id));
+		$url = get_the_post_thumbnail($id, 'full', array('class' => $custom_class, 'alt' => $alt, 'title' => $alt));
+		if ($url !== '') {
+			return changeAttrImage($url);
+		}
+		if ($fallback_url !== '') {
+			$cls_attr = esc_attr(trim('lozad ' . $custom_class));
+			return '<img class="' . $cls_attr . '" data-src="' . esc_url($fallback_url) . '" alt="' . esc_attr($alt) . '" />';
+		}
+		return '';
 	}
 	if ($type == "url") {
-		$url = get_the_post_thumbnail_url($id, 'full', array('class' => ''));
-		return $url;
+		$url = get_the_post_thumbnail_url($id, 'full');
+		return $url ? $url : $fallback_url;
 	}
+	return '';
 }
 
 add_filter('wp_lazy_loading_enabled', '__return_true');

@@ -1,0 +1,389 @@
+{
+    "key": "group_theme_options",
+    "title": "Theme Options: Cài đặt chung",
+    "fields": [
+        {
+            "key": "field_opt_tab_header",
+            "label": "Header & Chung",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_opt_header_logo",
+            "label": "Logo Header",
+            "name": "opt_header_logo",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_opt_tab_footer",
+            "label": "Footer & Liên hệ",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_opt_footer_logo",
+            "label": "Logo Footer",
+            "name": "opt_footer_logo",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_opt_footer_bg_desktop",
+            "label": "Ảnh nền Decor Footer (Desktop)",
+            "name": "opt_footer_bg_desktop",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_opt_footer_bg_mobile",
+            "label": "Ảnh nền Decor Footer (Mobile)",
+            "name": "opt_footer_bg_mobile",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_opt_footer_address_title",
+            "label": "Tiêu đề cột Địa chỉ",
+            "name": "opt_footer_address_title",
+            "type": "text",
+            "default_value": "ĐỊA CHỈ TRỤ SỞ"
+        },
+        {
+            "key": "field_opt_footer_address",
+            "label": "Địa chỉ trụ sở",
+            "name": "opt_footer_address",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_opt_footer_address_link",
+            "label": "Link Google Maps địa chỉ",
+            "name": "opt_footer_address_link",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_opt_footer_contact_title",
+            "label": "Tiêu đề cột Liên hệ",
+            "name": "opt_footer_contact_title",
+            "type": "text",
+            "default_value": "LIÊN HỆ"
+        },
+        {
+            "key": "field_opt_footer_contact_infos",
+            "label": "Danh sách thông tin liên hệ (contact-infos)",
+            "name": "opt_footer_contact_infos",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm dòng liên hệ",
+            "sub_fields": [
+                {
+                    "key": "field_opt_footer_contact_infos_item_icon",
+                    "label": "Icon (Ảnh / SVG)",
+                    "name": "item_icon",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all",
+                    "mime_types": "svg,png,jpg,jpeg,webp"
+                },
+                {
+                    "key": "field_opt_footer_contact_infos_item_icon_name",
+                    "label": "Tên Material Icon (nếu không up ảnh)",
+                    "name": "item_icon_name",
+                    "type": "text",
+                    "instructions": "Ví dụ: call, mail, location_on"
+                },
+                {
+                    "key": "field_opt_footer_contact_infos_item_label",
+                    "label": "Nhãn (hiển thị trên Mobile)",
+                    "name": "item_label",
+                    "type": "text",
+                    "instructions": "Ví dụ: Hotline, Email"
+                },
+                {
+                    "key": "field_opt_footer_contact_infos_item_content",
+                    "label": "Nội dung liên hệ",
+                    "name": "item_content",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                }
+            ]
+        },
+        {
+            "key": "field_opt_footer_social_title",
+            "label": "Tiêu đề cột Kết nối",
+            "name": "opt_footer_social_title",
+            "type": "text",
+            "default_value": "KẾT NỐI"
+        },
+        {
+            "key": "field_opt_footer_socials",
+            "label": "Mạng xã hội",
+            "name": "opt_footer_socials",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm mạng xã hội",
+            "sub_fields": [
+                {
+                    "key": "field_opt_footer_socials_item_icon_class",
+                    "label": "Class Icon (FontAwesome)",
+                    "name": "item_icon_class",
+                    "type": "text",
+                    "instructions": "Ví dụ: fa-brands fa-facebook-f"
+                },
+                {
+                    "key": "field_opt_footer_socials_item_icon",
+                    "label": "Hoặc Icon SVG/Ảnh",
+                    "name": "item_icon",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all",
+                    "mime_types": "svg,png"
+                },
+                {
+                    "key": "field_opt_footer_socials_item_link",
+                    "label": "Liên kết",
+                    "name": "item_link",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        },
+        {
+            "key": "field_opt_footer_mobile_title",
+            "label": "Tiêu đề khối liên hệ (Mobile)",
+            "name": "opt_footer_mobile_title",
+            "type": "text",
+            "default_value": "thông tin liên hệ"
+        },
+        {
+            "key": "field_opt_footer_form_intro",
+            "label": "Mô tả Form Footer (Mobile)",
+            "name": "opt_footer_form_intro",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_opt_footer_form_shortcode",
+            "label": "Shortcode CF7 Footer (Mobile)",
+            "name": "opt_footer_form_shortcode",
+            "type": "text"
+        },
+        {
+            "key": "field_opt_footer_gov_image",
+            "label": "Ảnh Bộ Công Thương",
+            "name": "opt_footer_gov_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "thumbnail",
+            "library": "all"
+        },
+        {
+            "key": "field_opt_footer_gov_link",
+            "label": "Link Bộ Công Thương",
+            "name": "opt_footer_gov_link",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_opt_footer_copyright",
+            "label": "Copyright",
+            "name": "opt_footer_copyright",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_opt_tab_fixed_tool",
+            "label": "Fixed Tool",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_opt_fixed_tool_items",
+            "label": "Danh sách nút Fixed Tool",
+            "name": "opt_fixed_tool_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm nút Fixed Tool",
+            "sub_fields": [
+                {
+                    "key": "field_opt_fixed_tool_items_item_icon",
+                    "label": "Icon (Ảnh / SVG)",
+                    "name": "item_icon",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all",
+                    "mime_types": "svg,png,jpg,jpeg,webp"
+                },
+                {
+                    "key": "field_opt_fixed_tool_items_item_icon_name",
+                    "label": "Tên Material Icon (nếu không up ảnh)",
+                    "name": "item_icon_name",
+                    "type": "text",
+                    "instructions": "Ví dụ: phone_in_talk, location_on"
+                },
+                {
+                    "key": "field_opt_fixed_tool_items_item_content",
+                    "label": "Nội dung (WYSIWYG)",
+                    "name": "item_content",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0,
+                    "instructions": "Nhập link, bôi đậm, in nghiêng tùy ý."
+                }
+            ]
+        },
+        {
+            "key": "field_opt_fixed_tool_socials",
+            "label": "Danh sách Social Chat (Fixed Tool)",
+            "name": "opt_fixed_tool_socials",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Thêm kênh chat",
+            "sub_fields": [
+                {
+                    "key": "field_opt_fixed_tool_socials_item_icon",
+                    "label": "Icon (SVG/Ảnh)",
+                    "name": "item_icon",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all",
+                    "mime_types": "svg,png"
+                },
+                {
+                    "key": "field_opt_fixed_tool_socials_item_link",
+                    "label": "Liên kết",
+                    "name": "item_link",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        },
+        {
+            "key": "field_opt_tab_partner",
+            "label": "Đối tác (Shared)",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_opt_partner_stroke",
+            "label": "Tiêu đề nền (Stroke)",
+            "name": "opt_partner_stroke",
+            "type": "text",
+            "default_value": "partners"
+        },
+        {
+            "key": "field_opt_partner_title",
+            "label": "Tiêu đề mục Đối tác",
+            "name": "opt_partner_title",
+            "type": "text",
+            "default_value": "đối tác của chúng tôi"
+        },
+        {
+            "key": "field_opt_partner_items",
+            "label": "Danh sách Đối tác",
+            "name": "opt_partner_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Thêm đối tác",
+            "sub_fields": [
+                {
+                    "key": "field_opt_partner_items_item_image",
+                    "label": "Logo Đối tác",
+                    "name": "item_image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_opt_partner_items_item_content",
+                    "label": "Mô tả",
+                    "name": "item_content",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_opt_partner_items_item_phone",
+                    "label": "Số điện thoại",
+                    "name": "item_phone",
+                    "type": "text"
+                },
+                {
+                    "key": "field_opt_partner_items_item_map_link",
+                    "label": "Link Bản đồ",
+                    "name": "item_map_link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_opt_partner_items_item_email",
+                    "label": "Email",
+                    "name": "item_email",
+                    "type": "text"
+                },
+                {
+                    "key": "field_opt_partner_items_item_website",
+                    "label": "Website",
+                    "name": "item_website",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "theme-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true
+}

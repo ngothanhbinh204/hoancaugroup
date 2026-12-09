@@ -1,30 +1,4 @@
 <?php
-function log_dump($data)
-{
-	// Use the PHP ob_start function to capture the output of the var_dump function
-	ob_start();
-	var_dump($data);
-	$dump = ob_get_clean();
-
-	// Use the PHP highlight_string function to highlight the syntax
-	$highlighted = highlight_string("<?php\n" . $dump . "\n?>", true);
-
-	// Remove the PHP tags and wrap the highlighted code in a <pre> tag
-	$formatted = '<pre>' . substr($highlighted, 27, -8) . '</pre>';
-
-	// Add custom CSS styles for the .php and .hlt classes
-	$custom_css = 'pre {position: static;
-		background: #ffffff80;
-		// max-height: 50vh;
-		width: 100vw;
-	}
-	pre::-webkit-scrollbar{
-	width: 1rem;}';
-
-	// Wrap the custom CSS in a <style> tag
-	$formatted_css = '<style>' . $custom_css . '</style>';
-	echo ($formatted_css . $formatted);
-}
 
 function empty_content($str)
 {
@@ -190,5 +164,71 @@ add_action('pre_get_posts', function ($query) {
 		$query->set('post_type', array('post', 'project', 'industry', 'recruitment'));
 	}
 });
+
+
+
+/**
+ * Lấy danh sách ngôn ngữ WPML đã chuẩn hóa (EN / VN)
+ *
+ * @param string $args Tham số truyền vào icl_get_languages
+ * @return array Danh sách ngôn ngữ với các key: code, label, flag, url, active, native_name
+ */
+if (!function_exists('canhcam_get_languages')) {
+	function canhcam_get_languages($args = 'skip_missing=0&orderby=code') {
+		$result = array();
+
+		if (function_exists('icl_get_languages')) {
+			$languages = icl_get_languages($args);
+
+			if (!empty($languages)) {
+				foreach ($languages as $lang) {
+					$raw_code = strtolower($lang['language_code'] ?? $lang['code'] ?? '');
+
+					// Chuẩn hóa tên hiển thị & đường dẫn cờ
+					if (strpos($raw_code, 'en') === 0) {
+						$label = 'EN';
+						$flag  = get_template_directory_uri() . '/img/EN.png';
+					} elseif ($raw_code === 'vi' || strpos($raw_code, 'vn') !== false) {
+						$label = 'VN';
+						$flag  = get_template_directory_uri() . '/img/VN.png';
+					} else {
+						$label = strtoupper(!empty($lang['display_code']) ? $lang['display_code'] : $raw_code);
+						$flag  = $lang['country_flag_url'] ?? '';
+					}
+
+					$result[] = array(
+						'code'        => $raw_code,
+						'label'       => $label,
+						'flag'        => $flag,
+						'url'         => $lang['url'] ?? home_url('/'),
+						'active'      => !empty($lang['active']),
+						'native_name' => $lang['native_name'] ?? $label,
+					);
+				}
+			}
+		} else {
+			$result = array(
+				array(
+					'code'        => 'vi',
+					'label'       => __('VN', 'canhcamtheme'),
+					'flag'        => get_template_directory_uri() . '/img/VN.png',
+					'url'         => home_url('/'),
+					'active'      => true,
+					'native_name' => 'Tiếng Việt',
+				),
+				array(
+					'code'        => 'en',
+					'label'       => __('EN', 'canhcamtheme'),
+					'flag'        => get_template_directory_uri() . '/img/EN.png',
+					'url'         => home_url('/en/'),
+					'active'      => false,
+					'native_name' => 'English',
+				),
+			);
+		}
+
+		return $result;
+	}
+}
 
 ?>

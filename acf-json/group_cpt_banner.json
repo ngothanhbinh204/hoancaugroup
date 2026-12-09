@@ -82,6 +82,57 @@
             "delay": 0
         },
         {
+            "key": "field_cpt_banner_brand",
+            "label": "Thương hiệu / Tagline (Banner Trang chủ)",
+            "name": "banner_brand",
+            "type": "text",
+            "instructions": "Ví dụ: Hoan Cau Group · Since 1993",
+            "default_value": "Hoan Cau Group · Since 1993",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_cpt_banner_type",
+                        "operator": "==",
+                        "value": "home_slide"
+                    }
+                ]
+            ]
+        },
+        {
+            "key": "field_cpt_banner_say_line_1",
+            "label": "Dòng giới thiệu 1 (Banner Trang chủ)",
+            "name": "banner_say_line_1",
+            "type": "text",
+            "instructions": "Ví dụ: Hơn ba thập kỷ kiến tạo giá trị",
+            "default_value": "Hơn ba thập kỷ kiến tạo giá trị",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_cpt_banner_type",
+                        "operator": "==",
+                        "value": "home_slide"
+                    }
+                ]
+            ]
+        },
+        {
+            "key": "field_cpt_banner_say_line_2",
+            "label": "Dòng giới thiệu 2 (Banner Trang chủ)",
+            "name": "banner_say_line_2",
+            "type": "text",
+            "instructions": "Ví dụ: Tập đoàn kinh tế đa ngành - Hình thành năm 1993",
+            "default_value": "Tập đoàn kinh tế đa ngành - Hình thành năm 1993",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_cpt_banner_type",
+                        "operator": "==",
+                        "value": "home_slide"
+                    }
+                ]
+            ]
+        },
+        {
             "key": "field_cpt_banner_about_year",
             "label": "Năm / Số nổi bật (Banner Giới thiệu)",
             "name": "banner_about_year",

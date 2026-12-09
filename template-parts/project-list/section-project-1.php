@@ -37,9 +37,18 @@ if (empty($items) || !is_array($items)) {
 		?>
 			<div class="wrap-project-collection collection-<?php echo esc_attr($col_num); ?> section-py">
 				<div class="container-160">
-					<?php if (!empty($decor)) : ?>
+					<?php if (!empty($decor)) :
+						$decor_id    = is_array($decor) && !empty($decor['ID']) ? absint($decor['ID']) : (is_numeric($decor) ? absint($decor) : 0);
+						$decor_url   = get_image_attrachment($decor, 'url');
+						$is_svg      = $decor_url && preg_match('/\.svg(\?.*)?$/i', $decor_url);
+						$decor_class = ($col_num > 1 && $is_svg) ? 'img-svg' : '';
+					?>
 						<div class="decor">
-							<?php echo get_image_attrachment($decor, 'image', array('class' => ($col_num > 1 ? 'img-svg' : ''), 'alt' => '')); ?>
+							<?php if ($decor_id) : ?>
+								<?php echo wp_get_attachment_image($decor_id, 'full', false, array('class' => $decor_class, 'alt' => '')); ?>
+							<?php elseif ($decor_url) : ?>
+								<img<?php echo $decor_class !== '' ? ' class="' . esc_attr($decor_class) . '"' : ''; ?> src="<?php echo esc_url($decor_url); ?>" alt="" />
+							<?php endif; ?>
 						</div>
 					<?php endif; ?>
 					<div class="wrapper grid items-center xl:grid-cols-[466fr_712fr_336fr] grid-cols-1 rem:gap-[46px]">
